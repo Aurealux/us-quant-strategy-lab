@@ -125,8 +125,8 @@
       "fee": 0.045
     }
   ],
-  "runs": 45,
-  "last_run": "2027-01-01T23:29:33.490785+00:00",
+  "runs": 46,
+  "last_run": "2027-01-02T03:40:03.713273+00:00",
   "last_prices": {
     "SPY": 723.41,
     "QQQ": 662.52,
@@ -142,15 +142,15 @@
   "equity": 992.6892512202481,
   "drawdown": -0.013915927227021618,
   "first_run_date": "2026-12-21",
-  "forward_days": 12,
+  "forward_days": 13,
   "strategy_version": "v1-2026-12-22",
   "data_quality": {
     "data_status": "SESSION_CLOSED",
-    "market_status": "AFTER_HOURS",
+    "market_status": "CLOSED",
     "price_source": "stooq",
-    "fetched_utc": "2027-01-01T23:29:40.072682+00:00",
+    "fetched_utc": "2027-01-02T03:40:08.695307+00:00",
     "coverage": 1.0,
-    "gap_minutes": 329.3,
+    "gap_minutes": 250.5,
     "provisional": true,
     "fetch_error": ""
   },
@@ -632,6 +632,19 @@
       "data_status": "SESSION_CLOSED",
       "coverage": 1.0,
       "gap_minutes": 329.3,
+      "equity": 992.69,
+      "provisional": true,
+      "fetch_error": ""
+    },
+    {
+      "started_utc": "2027-01-02T03:40:03.713273+00:00",
+      "fetched_utc": "2027-01-02T03:40:08.695307+00:00",
+      "asset_class": "us_stock",
+      "price_source": "stooq",
+      "market_status": "CLOSED",
+      "data_status": "SESSION_CLOSED",
+      "coverage": 1.0,
+      "gap_minutes": 250.5,
       "equity": 992.69,
       "provisional": true,
       "fetch_error": ""
